@@ -49,3 +49,6 @@ app.*.map.json
 
 # Hasil build APK
 *.apk
+
+# Hasil build APK
+*.apk
