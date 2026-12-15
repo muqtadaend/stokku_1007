@@ -1,14 +1,14 @@
 /// Konfigurasi sumber data REST API.
 ///
-/// Secara bawaan aplikasi membaca katalog dari DummyJSON (tanpa API key).
-/// Setelah file `api_data/products.json` kamu hosting di GitHub, isi [ownUrl]
-/// dengan URL raw-nya, misalnya:
-/// https://raw.githubusercontent.com/USERNAME/stokku-data/main/products.json
+/// Katalog produk dibaca dari file JSON di repositori GitHub proyek ini
+/// (api_data/products.json). DummyJSON hanya dipakai sebagai cadangan
+/// kalau [ownUrl] dikosongkan.
 class AppConfig {
   static const String dummyUrl = 'https://dummyjson.com/products?limit=60';
 
-  /// Isi dengan URL JSON milikmu sendiri.
-  static const String ownUrl = '';
+  /// URL JSON milik sendiri (repositori proyek di GitHub).
+  static const String ownUrl =
+      'https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/products.json';
 
   /// Bisa juga ditimpa saat build: --dart-define=PRODUCTS_URL=https://...
   static const String productsUrl = String.fromEnvironment(
