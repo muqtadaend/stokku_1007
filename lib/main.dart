@@ -71,14 +71,26 @@ class StokKuApp extends StatelessWidget {
     );
   }
 
-  ThemeData _buildTheme(Brightness brightness) {
+    ThemeData _buildTheme(Brightness brightness) {
+    const red = Color(0xFF8E1B1B);
+    const cream = Color(0xFFFAF0E4);
+    final isLight = brightness == Brightness.light;
+
+    var scheme = ColorScheme.fromSeed(seedColor: red, brightness: brightness);
+    if (isLight) {
+      // Mode terang memakai warna persis dari logo.
+      scheme = scheme.copyWith(
+        primary: red,
+        onPrimary: Colors.white,
+        surface: cream,
+        onSurface: const Color(0xFF2B2B2B),
+      );
+    }
+
     return ThemeData(
       useMaterial3: true,
       fontFamily: 'Poppins',
-      colorScheme: ColorScheme.fromSeed(
-        seedColor: const Color(0xFF0F766E),
-        brightness: brightness,
-      ),
+      colorScheme: scheme,
     );
   }
 }
