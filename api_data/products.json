@@ -1,16 +1,112 @@
 {
   "products": [
-    {"id": 1, "name": "Beras Premium 5 kg", "category": "Sembako", "price": 78000, "image": "https://picsum.photos/seed/beras/400/400", "supplier": "CV Tani Makmur", "description": "Beras pulen kualitas premium kemasan 5 kg."},
-    {"id": 2, "name": "Minyak Goreng 2 L", "category": "Sembako", "price": 36000, "image": "https://picsum.photos/seed/minyak/400/400", "supplier": "PT Sinar Pangan", "description": "Minyak goreng kelapa sawit kemasan pouch 2 liter."},
-    {"id": 3, "name": "Gula Pasir 1 kg", "category": "Sembako", "price": 17500, "image": "https://picsum.photos/seed/gula/400/400", "supplier": "CV Tani Makmur", "description": "Gula pasir putih kemasan 1 kg."},
-    {"id": 4, "name": "Mie Instan Goreng", "category": "Makanan", "price": 3500, "image": "https://picsum.photos/seed/mie/400/400", "supplier": "PT Sinar Pangan", "description": "Mie instan rasa goreng, per bungkus."},
-    {"id": 5, "name": "Biskuit Kelapa", "category": "Makanan", "price": 9000, "image": "https://picsum.photos/seed/biskuit/400/400", "supplier": "UD Berkah Snack", "description": "Biskuit kelapa renyah kemasan 200 g."},
-    {"id": 6, "name": "Air Mineral 600 ml", "category": "Minuman", "price": 4000, "image": "https://picsum.photos/seed/air/400/400", "supplier": "PT Tirta Segar", "description": "Air mineral botol 600 ml."},
-    {"id": 7, "name": "Teh Botol 450 ml", "category": "Minuman", "price": 6000, "image": "https://picsum.photos/seed/teh/400/400", "supplier": "PT Tirta Segar", "description": "Teh manis dalam kemasan botol 450 ml."},
-    {"id": 8, "name": "Kopi Sachet", "category": "Minuman", "price": 2500, "image": "https://picsum.photos/seed/kopi/400/400", "supplier": "UD Berkah Snack", "description": "Kopi instan sachet, per sachet."},
-    {"id": 9, "name": "Sabun Mandi Batang", "category": "Kebersihan", "price": 5500, "image": "https://picsum.photos/seed/sabun/400/400", "supplier": "PT Bersih Sejahtera", "description": "Sabun mandi batang 85 g."},
-    {"id": 10, "name": "Deterjen Bubuk 800 g", "category": "Kebersihan", "price": 22000, "image": "https://picsum.photos/seed/deterjen/400/400", "supplier": "PT Bersih Sejahtera", "description": "Deterjen bubuk kemasan 800 g."},
-    {"id": 11, "name": "Buku Tulis 38 Lembar", "category": "ATK", "price": 4500, "image": "https://picsum.photos/seed/buku/400/400", "supplier": "CV Kertas Jaya", "description": "Buku tulis bergaris 38 lembar."},
-    {"id": 12, "name": "Pulpen Hitam", "category": "ATK", "price": 3000, "image": "https://picsum.photos/seed/pulpen/400/400", "supplier": "CV Kertas Jaya", "description": "Pulpen tinta hitam 0.5 mm."}
+    {
+      "id": 1,
+      "name": "Beras Premium 5 kg",
+      "category": "Sembako",
+      "price": 78000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/beras.png",
+      "supplier": "CV Tani Makmur",
+      "description": "Beras pulen kualitas premium kemasan 5 kg."
+    },
+    {
+      "id": 2,
+      "name": "Minyak Goreng 2 L",
+      "category": "Sembako",
+      "price": 36000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/minyak.png",
+      "supplier": "PT Sinar Pangan",
+      "description": "Minyak goreng kelapa sawit kemasan pouch 2 liter."
+    },
+    {
+      "id": 3,
+      "name": "Gula Pasir 1 kg",
+      "category": "Sembako",
+      "price": 17500,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/gula.png",
+      "supplier": "CV Tani Makmur",
+      "description": "Gula pasir putih kemasan 1 kg."
+    },
+    {
+      "id": 4,
+      "name": "Mie Instan Goreng",
+      "category": "Makanan",
+      "price": 3500,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/mie-goreng.png",
+      "supplier": "PT Sinar Pangan",
+      "description": "Mie instan rasa goreng, per bungkus."
+    },
+    {
+      "id": 5,
+      "name": "Biskuit Kelapa",
+      "category": "Makanan",
+      "price": 9000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/biskuit.png",
+      "supplier": "UD Berkah Snack",
+      "description": "Biskuit kelapa renyah kemasan 200 g."
+    },
+    {
+      "id": 6,
+      "name": "Air Mineral 600 ml",
+      "category": "Minuman",
+      "price": 4000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/air-mineral.png",
+      "supplier": "PT Tirta Segar",
+      "description": "Air mineral botol 600 ml."
+    },
+    {
+      "id": 7,
+      "name": "Teh Botol 450 ml",
+      "category": "Minuman",
+      "price": 6000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/teh-botol.png",
+      "supplier": "PT Tirta Segar",
+      "description": "Teh manis dalam kemasan botol 450 ml."
+    },
+    {
+      "id": 8,
+      "name": "Kopi Sachet",
+      "category": "Minuman",
+      "price": 2500,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/kopi-sachet.png",
+      "supplier": "UD Berkah Snack",
+      "description": "Kopi instan sachet, per sachet."
+    },
+    {
+      "id": 9,
+      "name": "Sabun Mandi Batang",
+      "category": "Kebersihan",
+      "price": 5500,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/sabun.png",
+      "supplier": "PT Bersih Sejahtera",
+      "description": "Sabun mandi batang 85 g."
+    },
+    {
+      "id": 10,
+      "name": "Deterjen Bubuk 800 g",
+      "category": "Kebersihan",
+      "price": 22000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/deterjen.png",
+      "supplier": "PT Bersih Sejahtera",
+      "description": "Deterjen bubuk kemasan 800 g."
+    },
+    {
+      "id": 11,
+      "name": "Buku Tulis 38 Lembar",
+      "category": "ATK",
+      "price": 4500,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/buku-tulis.png",
+      "supplier": "CV Kertas Jaya",
+      "description": "Buku tulis bergaris 38 lembar."
+    },
+    {
+      "id": 12,
+      "name": "Pulpen Hitam",
+      "category": "ATK",
+      "price": 3000,
+      "image": "https://raw.githubusercontent.com/muqtadaend/stokku_1007/main/api_data/images/pulpen.png",
+      "supplier": "CV Kertas Jaya",
+      "description": "Pulpen tinta hitam 0.5 mm."
+    }
   ]
 }
