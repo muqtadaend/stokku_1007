@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657173307940",
+    "project_id": "stokku-1007",
+    "storage_bucket": "stokku-1007.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657173307940:android:06f70f70210739264caeb1",
+        "android_client_info": {
+          "package_name": "dev.appmob.muqtada.stokku_1007"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkBcgrySLHcYRjXDtExwiItmlm9gGO8Q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
